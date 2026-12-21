@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Es verdad? · Lo revisamos con fuentes</title>
+<meta name="description" content="Te llegó un video, un audio o una noticia y no sabes si creerle. La comunidad de Aries lo revisa con fuentes, gratis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--fondo:#0c1220;--panel:#141c2e;--borde:#22304a;--texto:#e9eef7;--suave:#9aa8c0;--acento:#19F2BF;--verdad:#2bd47d;--falso:#ff5a5f;--mitad:#ffc542;--sin:#8fa3c7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--fondo);color:var(--texto);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
+.envoltura{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:42px 0 26px;text-align:center}
+.marca{display:inline-flex;gap:8px;align-items:center;color:var(--acento);font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--borde);padding:6px 14px;border-radius:99px}
+h1{font-family:Fredoka,sans-serif;font-size:clamp(46px,11vw,78px);line-height:1;margin:18px 0 10px}
+h1 span{color:var(--acento)}
+.bajada{color:var(--suave);font-size:18px;max-width:520px;margin:0 auto}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:28px 0}
+.paso{background:var(--panel);border:1px solid var(--borde);border-radius:16px;padding:14px;text-align:center;font-size:14px;color:var(--suave)}
+.paso b{display:block;font-family:Fredoka;font-size:26px;color:var(--acento)}
+.mandar{display:block;text-align:center;background:var(--acento);color:#04211a;font-family:Fredoka;font-weight:700;font-size:20px;padding:16px;border-radius:16px;text-decoration:none;margin-bottom:34px}
+.mandar small{display:block;font-family:Nunito;font-weight:600;font-size:13px;opacity:.75}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.filtros button{background:var(--panel);color:var(--texto);border:1px solid var(--borde);border-radius:99px;padding:7px 14px;font:600 14px Nunito;cursor:pointer}
+.filtros button.activo{border-color:var(--acento);color:var(--acento)}
+.caso{background:var(--panel);border:1px solid var(--borde);border-radius:18px;padding:18px 18px 16px;margin-bottom:14px;border-left:6px solid var(--sin)}
+.caso.verdad{border-left-color:var(--verdad)}.caso.falso{border-left-color:var(--falso)}.caso.mitad{border-left-color:var(--mitad)}
+.sello{display:inline-block;font-family:Fredoka;font-weight:700;font-size:14px;padding:4px 12px;border-radius:99px;background:#1d2840;color:var(--sin);margin-bottom:8px}
+.verdad .sello{color:var(--verdad);background:#123425}.falso .sello{color:var(--falso);background:#3a1719}.mitad .sello{color:var(--mitad);background:#3a2f12}
+.caso h3{font-family:Fredoka;font-weight:600;font-size:21px;line-height:1.25;margin-bottom:8px}
+.caso p{color:#cdd6e6}
+.fuentes{margin-top:10px;font-size:13px;color:var(--suave)}
+.fuentes li{margin-left:18px}
+.meta{margin-top:8px;font-size:12px;color:#6f7f9c}
+.apoyo{margin:40px 0 20px;background:linear-gradient(135deg,#123a33,#141c2e);border:1px solid #1f5a4e;border-radius:20px;padding:24px;text-align:center}
+.apoyo h2{font-family:Fredoka;font-size:28px;margin-bottom:6px}
+.apoyo p{color:#cfe9e2;max-width:520px;margin:0 auto 14px}
+.apoyo .boton{display:inline-block;border:2px solid var(--acento);color:var(--acento);font:700 17px Fredoka;padding:11px 22px;border-radius:14px;text-decoration:none}
+.apoyo .como{font-size:14px;margin:14px auto 0;color:#a9d6ca}
+.reglas{font-size:14px;color:var(--suave);margin:26px 0;padding:16px;border:1px dashed var(--borde);border-radius:14px}
+footer{color:#5f6e8a;font-size:13px;text-align:center;padding:24px 0 40px}
+@media(max-width:520px){.paso{padding:10px 6px;font-size:12.5px}.paso b{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="envoltura">
+<header>
+  <div class="marca">♈ Comunidad Aries</div>
+  <h1>¿Es <span>verdad</span>?</h1>
+  <p class="bajada">Te llegó un video, un audio o una noticia y no sabes si creerle. Mándanoslo y lo revisamos con fuentes. Gratis.</p>
+</header>
+<div class="pasos">
+  <div class="paso"><b>1</b>Nos mandas lo que te llegó</div>
+  <div class="paso"><b>2</b>Lo revisamos con fuentes reales</div>
+  <div class="paso"><b>3</b>Queda aquí, para que nadie más caiga</div>
+</div>
+<a class="mandar" href="https://ig.me/m/aries.ia.os" target="_blank" rel="noopener">📩 Mándanos algo para revisar<small>por DM a @aries.ia.os (link, captura o audio)</small></a>
+<div class="filtros" id="filtros">
+  <button data-f="todos" class="activo">Todos</button>
+  <button data-f="verdad">✅ Verdad</button>
+  <button data-f="falso">❌ Falso</button>
+  <button data-f="mitad">🟡 Mitad cierto</button>
+  <button data-f="sin-confirmar">⚠️ Sin confirmar</button>
+</div>
+<div id="casos"></div>
+<div class="reglas"><b>Cómo revisamos:</b> buscamos la fuente original y la contrastamos con organismos oficiales y medios. Si no hay pruebas, lo decimos («sin confirmar»), aunque sea menos llamativo. Si nos equivocamos, lo corregimos aquí mismo y avisamos.</div>
+<div class="apoyo">
+  <h2>💚 Apoya a la comunidad</h2>
+  <p>Esto es gratis para todos y lo seguirá siendo. Si te sirvió y puedes, tu apoyo nos ayuda a seguir revisando y ayudando a más gente.</p>
+  <a class="boton" href="https://ig.me/m/aries.ia.os" target="_blank" rel="noopener" id="apoyar">Quiero apoyar</a>
+  <p class="como">Escríbenos <b>APOYO</b> por DM y te mandamos el link de <b>Mercado Pago</b> o los datos para <b>transferencia</b>, como te acomode. Cualquier monto ayuda.</p>
+</div>
+<footer>Hecho por la comunidad de Aries · @aries.ia.os</footer>
+</div>
+<script>
+const CASOS = [{"id": "kapo", "fecha": "21-12-2026", "pregunta": "¿El Kapo (y otros jugos) están contaminados por lo del Mapocho?", "veredicto": "falso", "etiqueta": "Falso, hasta hoy", "resumen": "No hay ninguna alerta sanitaria ni retiro de bebidas por el Mapocho. El Kapo lo elabora VJ S.A. en Renca, y las fábricas usan agua potable tratada, no agua del río.", "fuentes": ["Etiqueta del producto (VJ S.A., Av. Américo Vespucio 1651)", "Superintendencia del Medio Ambiente (SNIFA)", "Búsqueda de alertas y retiros, 21-12-2026"], "pidio": "Comunidad"}, {"id": "peces", "fecha": "21-12-2026", "pregunta": "¿Murieron peces en el Mapocho? (reel viral de 62 mil likes)", "veredicto": "sin-confirmar", "etiqueta": "Sin confirmar", "resumen": "El video muestra carpas en agua turbia, pero no dice dónde ni cuándo se grabó y termina con publicidad de una membresía. No encontramos ningún reporte en medios ni de autoridades que lo respalde.", "fuentes": ["Revisión del video cuadro por cuadro", "Búsqueda en medios y organismos oficiales, 21-12-2026"], "pidio": "Comunidad"}, {"id": "espejos", "fecha": "21-12-2026", "pregunta": "¿Van a poner 50.000 espejos en el espacio para iluminar la noche?", "veredicto": "mitad", "etiqueta": "Mitad cierto", "resumen": "La FCC de EE.UU. aprobó el 9 de julio de 2026 UN solo satélite de prueba de la empresa Reflect Orbital. Los 50.000 espejos son la meta de la empresa para 2035: no están aprobados.", "fuentes": ["Registro de la FCC (aprobación del 9-07-2026)", "Anuncios de Reflect Orbital"], "pidio": "Comunidad"}, {"id": "verde", "fecha": "21-12-2026", "pregunta": "¿El agua del Mapocho está verde?", "veredicto": "sin-confirmar", "etiqueta": "Sin evidencia", "resumen": "No hay reportes de agua verde en diciembre. La DGA anotó un color calipso en 2025. Ojo: el color del agua no dice cuánto metal tiene; eso solo lo dicen los análisis.", "fuentes": ["Dirección General de Aguas (DGA)", "Prensa de diciembre 2026"], "pidio": "Comunidad"}, {"id": "llave", "fecha": "21-12-2026", "pregunta": "¿Se puede tomar agua de la llave en Santiago con lo del Mapocho?", "veredicto": "verdad", "etiqueta": "Sí, según los controles", "resumen": "Aguas Andinas detuvo 6 de 8 plantas de Aguas Cordillera (Las Condes, Lo Barnechea, Vitacura) y abastece con agua del Maipo y pozos. La empresa informa que el agua cumple la norma de consumo.", "fuentes": ["Aguas Andinas", "Cooperativa (01-12-2026)", "Emol (09-12-2026)"], "pidio": "Comunidad"}, {"id": "mar", "fecha": "21-12-2026", "pregunta": "¿Es seguro bañarse en el mar de San Antonio?", "veredicto": "sin-confirmar", "etiqueta": "Sin datos oficiales", "resumen": "No encontramos informes oficiales sobre el agua de mar en la zona tras los derrames. Mientras no los haya, no se puede decir ni que sí ni que no. Lo seguimos.", "fuentes": ["Búsqueda de informes oficiales, 21-12-2026"], "pidio": "Comunidad"}];
+const ico = {verdad:"✅", falso:"❌", mitad:"🟡", "sin-confirmar":"⚠️"};
+function pintar(f){
+  const c = document.getElementById("casos"); c.innerHTML = "";
+  CASOS.filter(x => f==="todos" || x.veredicto===f).forEach(x => {
+    const d = document.createElement("article"); d.className = "caso " + x.veredicto; d.id = x.id;
+    d.innerHTML = `<span class="sello">${ico[x.veredicto]} ${x.etiqueta}</span><h3></h3><p></p><ul class="fuentes"></ul><div class="meta">Revisado el ${x.fecha} · lo pidió: ${x.pidio}</div>`;
+    d.querySelector("h3").textContent = x.pregunta; d.querySelector("p").textContent = x.resumen;
+    const ul = d.querySelector("ul"); x.fuentes.forEach(s => { const li = document.createElement("li"); li.textContent = s; ul.appendChild(li); });
+    c.appendChild(d);
+  });
+}
+document.getElementById("filtros").addEventListener("click", e => {
+  if(e.target.tagName!=="BUTTON") return;
+  document.querySelectorAll("#filtros button").forEach(b => b.classList.toggle("activo", b===e.target));
+  pintar(e.target.dataset.f);
+});
+pintar("todos");
+</script>
+</body>
+</html>
